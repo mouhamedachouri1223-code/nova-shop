@@ -1,0 +1,163 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #222;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* HERO */
+.hero {
+    background: #171717;
+    color: white;
+    padding: 90px 0;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.hero-text {
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.hero-image {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* BUTTONS */
+.btn-warning {
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px 25px;
+}
+
+/* FEATURES */
+.feature-box {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-7px);
+}
+
+.feature-box h3 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* PRODUCTS */
+.products-section {
+    background: #eeeeee;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* VIDEO */
+.demo-video {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    max-height: 320px;
+    margin: 15px auto 0;
+    border-radius: 12px;
+    background: black;
+    object-fit: cover;
+}
+
+/* FOOTER */
+.footer {
+    background: #171717;
+    color: white;
+    padding: 40px 0 20px;
+    margin-top: 30px;
+}
+
+.footer p {
+    color: #cccccc;
+    margin-bottom: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 720px) {
+    .hero {
+        padding: 55px 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+    }
+
+    .product-card img {
+        height: 200px;
+    }
+
+    .demo-video {
+        max-width: 100%;
+        max-height: 240px;
+    }
+}

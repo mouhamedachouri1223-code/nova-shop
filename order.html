@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | NOVA SHOP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a href="index.html" class="navbar-brand">NOVA SHOP</a>
+        <a href="cart.html" class="btn btn-warning">My Cart</a>
+    </div>
+</nav>
+
+<div class="container py-5">
+    <div class="card p-4 mx-auto" style="max-width:600px">
+        <h2 class="text-center mb-4">Complete Your Order</h2>
+
+        <div class="alert alert-info">
+            Order Total: <strong id="orderTotal">0 TND</strong>
+        </div>
+
+        <form id="orderForm">
+            <label class="form-label">Full Name</label>
+            <input type="text" id="customerName" class="form-control mb-3" required minlength="3">
+
+            <label class="form-label">Email</label>
+            <input type="email" id="customerEmail" class="form-control mb-3" required>
+
+            <label class="form-label">Phone Number</label>
+            <input type="tel" id="customerPhone" class="form-control mb-3"
+                   pattern="[0-9]{8}" placeholder="8 digits" required>
+
+            <label class="form-label">Delivery Address</label>
+            <textarea id="customerAddress" class="form-control mb-3"
+                      rows="3" required minlength="5"></textarea>
+
+            <label class="form-label">Payment Method</label>
+            <select id="paymentMethod" class="form-select mb-3" required>
+                <option value="">Choose payment method</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="Bank Transfer (Simulation)">Bank Transfer (Simulation)</option>
+            </select>
+
+            <button type="submit" class="btn btn-warning w-100">
+                Confirm Order
+            </button>
+        </form>
+
+        <p id="orderResult" class="text-center mt-3"></p>
+    </div>
+</div>
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container text-center">
+        <h4>NOVA SHOP</h4>
+        <p>Your online shopping destination.</p>
+        <p>Email: contact@novashop.com | Phone: +216 71 000 000</p>
+        <p>Created by: Mouhamed Melki, Esm Coéquipier 2, Esm Coéquipier 3 (ISET Béja - TI3)</p>
+        <p class="mt-2">
+            <a href="admin.html" class="text-warning text-decoration-none fw-bold">Admin Panel</a>
+        </p>
+        <hr>
+        <p>© 2026 NOVA SHOP. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/order.js"></script>
+</body>
+</html>
